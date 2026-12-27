@@ -2,12 +2,6 @@
 
 ### ☁️ DevOps Engineer | Data Engineer | Cloud & Systems Architecture
 
-I build and maintain technology solutions focused on **cloud infrastructure, automation, data engineering, and scalable systems**.
-
-With a background in IT infrastructure and software development, I combine operational experience with engineering practices to create reliable, maintainable, and efficient solutions.
-
-I'm interested in collaborating with international teams and businesses on cloud, infrastructure, automation, and data-driven projects.
-
 ---
 
 ## 🚀 Core Expertise
@@ -56,30 +50,6 @@ I'm interested in collaborating with international teams and businesses on cloud
 
 ---
 
-## 📌 Featured Projects
-
-My repositories explore practical implementations and solutions involving:
-
-- **Cloud Infrastructure:** Architecture, configuration, and cloud resource management.
-- **DevOps & Automation:** Deployment workflows, infrastructure automation, and operational efficiency.
-- **Data Engineering:** Data integration, ETL pipelines, database management, and analytics.
-- **Software Architecture:** Maintainable backend systems, API development, and distributed applications.
-
-Check my pinned repositories for selected projects and technical implementations.
-
----
-
-## 🎯 Current Focus
-
-- Cloud Infrastructure & DevOps Engineering
-- Data Engineering & Cloud Analytics
-- Infrastructure as Code (IaC)
-- CI/CD and deployment automation
-- Monitoring, observability, and reliability
-- Distributed systems and scalable architectures
-
----
-
 ## 🤝 Let's Connect
 
 I'm open to international collaborations, freelance opportunities, and technical consulting projects.
@@ -87,4 +57,3 @@ I'm open to international collaborations, freelance opportunities, and technical
 If you're looking for support with cloud infrastructure, DevOps, automation, backend development, or data solutions, let's connect.
 
 - **GitHub:** [JimmyStarling](https://github.com/JimmyStarling)
-- **Design Portfolio:** [Behance](https://www.behance.net/jimmystarling)
